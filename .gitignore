@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+local/
+.ledger-manifest.json
+開発ログ.md
+引き継ぎ書.md
+残タスク総覧.md
